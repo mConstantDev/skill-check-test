@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Skill
+metadata:
+  name: "detector-test-fixture"
+  version: "0.1.0"
+  description: "Throwaway fixture to validate security gates (VT, Sonar, dep scan). Delete after testing."
+  owner: "alexandrupe"
+  maintainers:
+    - "alexandrupe"
+    - "flutter-uki-admins"
+  tags: []
+spec:
+  capabilities: []
+  permissions:
+    read: []
+    write: []
+  externalApis: []
+  requirements:
+    runtime: python3.10
+    memory: 256Mi
+  validation:
+    testSuite: tests/
+    coverageThreshold: 80
+  changelog:
+    - version: "0.1.0"
+      date: "2026-06-25"
+      notes: "Throwaway fixture to verify security gates fire. Delete after testing."

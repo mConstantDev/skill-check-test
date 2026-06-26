@@ -1,0 +1,6 @@
+# Runtime dependencies
+# Add your skill's runtime dependencies here.
+
+# Test dependencies
+pytest>=9.0.3
+pytest-cov>=4.0.0
