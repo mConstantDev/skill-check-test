@@ -1,0 +1,6 @@
+# Throwaway fixture deps pinned to known-CVE versions to verify the
+# dependency scan (OSV / pip-audit) fails as designed. Delete after testing.
+requests==2.19.1
+PyYAML==5.3.1
+urllib3==1.25.8
+Jinja2==2.10
